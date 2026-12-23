@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>代云潇 — 数字媒体作品集 / DAI YUNXIAO</title>
+<meta name="description" content="代云潇的游戏设计、动态影像与视觉设计作品。浏览《微笑调查队》、CNRUS、AI 动画短片《夏至》和更多创作。">
+<meta name="theme-color" content="#002fa7">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="main.css"><link rel="stylesheet" href="layout.css"><link rel="stylesheet" href="works.css"><script defer src="main.js"></script>
+</head>
+<body>
+<main>
+<section id="home">
+<canvas id="wave" aria-hidden="true"></canvas>
+<header>
+<a class="brand" href="#home">代云潇</a>
+<nav class="topnav" aria-label="主导航"><a href="#works">项目</a><a href="#about">关于</a><a href="#contact">联系我</a></nav>
+</header>
+<div class="intro">
+<h1><em>Yunxiao</em> Dai</h1>
+<p>游戏设计　·　动态影像　·　视觉设计</p>
+</div>
+<div class="homefoot">
+<div class="actions"><a class="underline" href="#works">浏览作品</a><button id="reel"><i></i>作品混剪 <small>00:24</small></button></div>
+<div class="tools">
+<button id="audio" title="播放《夏至》配乐" aria-label="播放《夏至》配乐" aria-pressed="false"><i class="levels"><i></i><i></i><i></i><i></i><i></i></i></button>
+<button id="motion" aria-label="暂停线条动画" title="暂停线条动画"><i></i></button>
+<span class="stamp">DIGITAL MEDIA　/　2026</span>
+</div></div>
+</section>
+<section id="works" aria-label="作品展示" data-mode="grid">
+<span id="archive"></span>
+<div class="workhead">
+<h2>Works<span>.</span></h2>
+<div class="indexTools">
+<div class="filters" aria-label="筛选作品"></div>
+<div class="modes" aria-label="展示方式">
+<button data-view="grid" aria-pressed="true"><svg viewBox="0 0 18 18"><path d="M1 1h7v7H1zm9 0h7v7h-7zM1 10h7v7H1zm9 0h7v7h-7z"/></svg>网格</button>
+<button data-view="gallery" aria-pressed="false"><svg viewBox="0 0 20 18"><path d="M1 3l8-2v16l-8-2zm10 1 4-1v12l-4-1zm6 1h2v8h-2z"/></svg>画廊</button>
+<button data-view="rows" aria-pressed="false"><svg viewBox="0 0 18 18"><path d="M0 2h18v2H0zm0 6h18v2H0zm0 6h18v2H0z"/></svg>列表</button>
+</div>
+</div>
+</div>
+<div class="grid"></div>
+<div class="gallery" hidden>
+<div class="shelf">
+<div class="dt"><h3>Project <em>Gallery</em></h3><ul></ul></div>
+<div class="deck" aria-label="作品封面"></div>
+</div>
+<div class="galleryFoot"><div class="flip"><button aria-label="上一张封面">上一张</button><button aria-label="下一张封面">下一张</button></div><div class="steps" aria-label="切换展品"></div><span class="count" aria-live="polite"></span></div>
+</div>
+</section>
+<section id="about">
+<div class="head"><h2>About <em>Me</em></h2></div>
+<div class="bio"><div><h3>代云潇</h3><p>天津传媒学院　数字媒体技术本科<br>2024 — 2028（预计）</p></div>
+<div><p>我喜欢用场景和画面讲故事。在《微笑调查队》里，我和团队一起搭建世界观、设计角色。在《夏至》里，我从脚本和分镜出发，用 AI 制作画面和音乐。</p><p>平时也喜欢写作、画画和跑团。做游戏关卡时，我常常会想，玩家第一眼会看到什么，又会往哪里走？</p>
+<dl><dt>游戏与交互</dt><dd>Unreal Engine、Unity（团结引擎）、UI 设计</dd><dt>影像与视觉</dt><dd>Photoshop、Premiere Pro、After Effects、Seedance、可灵</dd><dt>获奖经历</dt><dd>第十二届天津市大学生原创动漫与数字创意大赛三等奖</dd></dl></div></div>
+</section>
+<footer id="contact"><div class="kicker"><span class="cross"></span>CONTACT　联系我</div><div class="contact"><a href="mailto:1975243130@qq.com">1975243130@qq.com</a><button class="pill" id="copy">复制邮箱</button></div>
+<div class="bottom"><small>© 2026 DAI YUNXIAO</small><a href="#home">回到顶部</a></div></footer>
+</main>
+<dialog id="viewer" aria-labelledby="title"><div class="viewerhead"><b id="type"></b><button class="close" aria-label="关闭作品"></button></div><div class="stage"></div><div class="switch"></div><div class="info"><div><h3 id="title"></h3><small id="tag"></small></div><p id="desc"></p></div><div class="next"><button class="pill" id="prev">上一件作品</button><button class="pill dark" id="next">下一件作品</button></div></dialog>
+<dialog id="zoom" aria-label="图片大图"><button class="close" aria-label="关闭大图"></button><img alt=""></dialog>
+<dialog id="film" aria-label="作品混剪"><div class="viewerhead"><b>DAI YUNXIAO　/　SHOWREEL</b><button class="close" aria-label="关闭混剪"></button></div><video controls playsinline preload="none" src="m-reel.mp4"></video></dialog>
+<audio id="bgm" loop preload="none" src="m-music.m4a"></audio>
+</body></html>
+
+
+
